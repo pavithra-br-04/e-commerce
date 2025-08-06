@@ -1,0 +1,283 @@
+
+
+.main{
+    background-color: rgb(135, 185, 78);
+}
+.cart{
+    color: black;
+}
+.cart:hover{
+    color: white;
+    transform: scale(1.05);
+    transition: transform 0.5s ease-in-out;
+}
+.Brand{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.Brand2{
+    font-style: italic;
+    font-size: large;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    transition: transform 0.5s ease-in-out;
+}
+.card-body>img:hover{
+    transform: scale(1.05);
+    transition: transform 0.5s ease-in-out;
+}
+h3{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: aliceblue;
+}
+
+/* sign up */
+/* style="background-color: #e7f6d1;" */
+.signup-container{
+    background-color: #87b94e;
+    border: 3px solid black;
+}
+
+.signup-button:hover{
+    transform: scale(1.01);
+    transition: transform 0.5s ease-in-out;
+}
+.form-control:hover{
+    transform: scale(1.01);
+    transition: transform 0.5s ease-in-out;
+}
+.signup-image:hover{
+    transform: scale(1.01);
+    transition: transform 0.5s ease-in-out;
+}
+
+/* profile */
+
+.profile-container{
+    
+    font-size:40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.margin{
+    margin-top: 160px;
+}
+.margin2{
+    margin-top: 120px;
+}
+
+/* Airpod */
+.addtocart{
+    background-color: orange;
+    color: aliceblue;
+}
+.addtocart:hover{
+    transform: scale(1.03);
+    transition: transform 0.5s ease-in-out;
+    color: black;
+    border: 1px solid black;
+    background-color:orange ;
+}
+.buynow{
+    background-color: orangered;
+    color: aliceblue;
+
+}
+.buynow:hover{
+    transform: scale(1.03);
+    transition: transform 0.5s ease-in-out;
+    color: black;
+    border: 1px solid black;
+    background-color:orangered ;
+}
+img:hover{
+    transform: scale(1.03);
+    transition: transform 0.5s ease-in-out;
+}
+
+.font{
+    font-size: 15px;
+}
+
+/* landng */
+.signup-button1{
+    margin-left: 510px;
+  
+}
+.signup-image{
+    margin-top: 100px;
+}
+
+/* order page */
+
+.order-list{
+    font-size: 30px;
+    font-family: sans-serif;
+}
+
+/* cart */
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+    
+
+
+
+
+.div5 {
+    grid-row-start: 2;
+}
+
+.div6 {
+    grid-row-start: 2;
+}
+
+.div7 {
+    grid-row-start: 2;
+}
+
+.div8 {
+    grid-row-start: 2;
+}
+
+.div9 {
+    grid-row-start: 3;
+}
+
+.div10 {
+    grid-row-start: 3;
+}
+
+.div11 {
+    grid-row-start: 3;
+}
+
+.div12 {
+    grid-row-start: 3;
+}
+
+.div13 {
+    grid-row-start: 4;
+}
+
+.div14 {
+    grid-row-start: 4;
+}
+
+.div15 {
+    grid-row-start: 4;
+}
+
+.div16 {
+    grid-row-start: 4;
+}
+              
+
+/* quantity box */
+
+/* .quantity-box {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}  */
+
+/* .qty-btn {
+  background: #f0f0f0;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 16px;
+  text-align: center;
+} */
+/*  */
+.qty-btn:hover {
+  background: #ddd;
+} 
+
+.qty-input {
+  width: 30px;
+  text-align: center;
+  border: none;
+  font-size: 15px;
+  outline: none;
+} 
+
+
+.order-list1{
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-top: 130px;
+    font-weight: bold;
+}
+.order-tracker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 30px auto;
+  width: 40%;
+  /* position: relative; */
+}
+/* 
+.step {
+  position: relative;
+  text-align: center;
+  flex: 1;
+  padding: 10px;
+  font-weight: bold;
+  color: gray;
+} */
+
+/* .step::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(50%);
+  width: 15px;
+  height: 15px;
+  background: gray;
+  border-radius: 50%;
+  z-index: 2;
+} */
+
+/* 
+.step::after {
+  content: '';
+  position: absolute;
+  top: 26px;
+  left: -50%;
+  width: 100%;
+  height: 4px;
+  background: gray;
+  z-index: 5;
+} */
+/* 
+.step:first-child::after {
+  display: none;
+} */
+
+/* .completed {
+  color: green;
+} */
+/* 
+.completed::before {
+  background: green;
+} */
+
+/* .completed::after {
+  background: green;
+}
+
+.active {
+  color: orange;
+}
+
+.active::before {
+  background: orange;
+} */

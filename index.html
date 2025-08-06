@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- bs link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- Js link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- fontawesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- css link -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+
+<body>
+    <!-- navbar start   bg-body-tertiary -->
+    <nav class="navbar navbar-expand-lg border border-2 border-success">
+        <div class="container-fluid d-flex justify-content-between">
+            <div>
+                <div class="Brand"><a class="navbar-brand display-3 fs-3 fw-bold" href="#"><img
+                            src="./images/Snap.n.Shop (4)4.png" style="width: 300px; height:80px" alt=""></a></div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div style="width:75%;" class="d-flex justify-content-between">
+                <div>
+                    <form class="d-flex" role="search" style="width:500px;">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+                <div style="width: 300px;" class="d-flex justify-content-evenly">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active me-3" aria-current="page" href="index.html">Home</a>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle me-3" role="button"
+                                    data-bs-toggle="dropdown">
+                                    Account</a>
+                                <!-- <button class="btn btn-light me-3 nav-link dropdown-toggle" data-bs-toggle="dropdown"><a href="signin.html" class="text-dark">Login</a></button> -->
+                                <!-- New Customer    <span class="ms-5 text-primary">Sign-Up</span> -->
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+                                    <li><a class="dropdown-item" href="./order.html">Orders</a></li>
+                                    <li><a class="dropdown-item" href="#">Wishlist(6)</a></li>
+                                    <li><a class="dropdown-item" href="#">Notification</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="./landing.html">Logout</a></li>
+                            </li>
+                        </ul>
+
+                        <!-- <li class="nav-item">
+                                <a class="me-5" aria-disabled="true">profile</a>
+                            </li> -->
+                        <li class="nav-item">
+                            <button type="button" class="btn btn-outline-success position-relative">
+                                <a href="cart.html" class="cart"><i class="fa-solid fa-cart-shopping "></i>Cart</a>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    2
+                                    <span class="visually-hidden">unread messages</span>
+                                </span>
+                            </button>
+
+                            <!-- <a class="nav-link" href="#"> -->
+                        </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end -->
+    <!-- <class="card-img-top" ></class> -->
+    <!-- electronic product card start -->
+    <div class="main">
+        <div>
+            <h3 class="text-center fw-bolder pt-5">Best of Electronics</h3>
+            <div class="container-fluid d-flex justify-content-center ms-3">
+                <div class="card me-5 ms-5 " style="width: 200px; height: 300px;">
+                    <a href="airpod.html">
+                        <div class="card-body">
+                            <img src="./images/download (1).jpg" class="card-img-top alt=""> </a>
+      <p class=" card-text text-center text-dark fw-bold">Apple Airpods <br>from 30,000 onwards</p>
+                        </div>
+                   
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <a href="handheld.html"><img src="./images/JISULIFE Portable Handheld Fan.jpg"
+                                style="height: 210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Handheld Fans <br> upto 30% off</p>
+                    </div>
+                </div>
+                <!-- <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/download (3).jpg" height="210px" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Headphones <br> from 8,000 onwards</p>
+                    </div>
+                </div> -->
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <a href="iphone.html"><img src="./images/download.jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center text-dark fw-bold">Iphones <br> upto 60,990 off on exchange </p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <a href="smart_watch.html"><img src="./images/download (2).jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center text-dark fw-bold">Smart Watches <br> upto 30% off</p>
+                    </div>
+                </div>
+                <!-- <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/Budget-Friendly Blenders That Don’t Compromise on Power.jpg"
+                            style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Blenders <br> upto 50% off</p>
+                    </div>
+                </div> -->
+            </div>
+
+            <!-- electronic product cARD END -->
+
+
+            <!-- dresses  start-->
+            <div class="mt-5 ms-5">
+                <h3 class="text-center fw-bolder mt-5">Dresses and Beauty Products</h3>
+                <div class="d-flex justify-content-center ms-5">
+                    <!-- <div class="card me-5 ms-5" style="width: 200px; height: 300px;">
+                        <div class="card-body">
+                            <img src="./images/download (8).jpg" style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold"> Gorgeous Peach <br> Kurthi Set</p>
+                        </div>
+                    </div> -->
+                    <div class="card me-5" style="width: 200px; height: 300px;">
+                        <div class="card-body">
+                            <a href="formal.html"><img src="./images/download (11).jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Formal Shirt and Trousers</p>
+                        </div>
+                    </div>
+                    <div class="card me-5" style="width: 200px; height: 300px;">
+                        <div class="card-body">
+                           <a href="ethinic.html"> <img src="./images/download (10).jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Ethinic <br>Sets</p>
+                        </div>
+                    </div>
+                    <div class="card me-2" style="width: 200px; height: 300px;">
+                        <div class="card-body">
+                           <a href="rare.html"> <img src="./images/Rare Beauty Blush (Worth).jpg" style="height:210px;"
+                                class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Rare Beauty Blushes</p>
+                        </div>
+                    </div>
+                    <div class="card me-5 ms-5" style="width: 200px; height: 300px;">
+                        <div class="card-body">
+                           <a href="foundation.html"> <img src="./images/download (4).jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold"> Sugar Foundation</p>
+                        </div>
+                    </div>
+                    <!-- <div class="card me-5" style="width: 200px; height: 300px;">
+                        <div class="card-body">
+                            <img src="./images/download (9).jpg" style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Elegant Kurthi <br> Sets</p>
+                        </div>
+                    </div> -->
+                    <!-- <div class="card me-5" style="width: 200px; height: 300px;">
+                        <div class="card-body">
+                            <img src="./images/Soft girl businesswoman spring aesthetic.jpg" style="height:210px;"
+                                class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Co-ord <br> Sets</p>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+        <!-- dresses  end-->
+
+        <!-- accesoriess start-->
+        <!-- <div class="mt-5">
+            <h3 class="text-center fw-bolder mt-5"> Beauty Products</h3>
+            <div class="d-flex justify-content-center">
+                <div class="card me-5 ms-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/download (4).jpg" style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold"> Sugar Foundation</p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/Black Barbie.jpg" style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">MyGlam Lipsticks</p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/Rare Beauty Blush (Worth).jpg" style="height:210px;"
+                            class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Rare Beauty Blushes</p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/Colourpop Bare Necessities palette.jpg" style="height:210px;"
+                            class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Colourpop Eye palette</p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/𝑷𝒊𝒏𝒌 𝒆𝒚𝒆𝒍𝒂𝒔𝒉 𝑪𝒖𝒓𝒍𝒆𝒓 ᰔ.jpg" style="height:210px;"
+                            class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Eyelash Curler</p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/download (5).jpg" style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Victorias Secret Morning Bloom</p>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+
+        <!-- accessories end -->
+
+        <!-- home products start -->
+        <div class="mt-5">
+            <h3 class="text-center fw-bolder mt-5">Home Accesoriess</h3>
+            <div class="d-flex justify-content-center">
+                <div class="card me-5 ms-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                       <a href="utensil.html"> <img src="./images/download (12).jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Utensils Sets</p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                       <a href="sofa.html"> <img src="./images/home decore pumpkin sofa.jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Home Decor Pumpkin Sofa</p>
+                    </div>
+                </div>
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                       <a href="vase.html"> <img src="./images/The Vases That Broke the Internet (And Maybe a Few Hearts).jpg"
+                            style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Elegant Vases </p>
+                    </div>
+                </div>
+                <!-- <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/download (13).jpg" style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">White Knife set</p>
+                    </div>
+                </div> -->
+                <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                       <a href="key.html"> <img src="./images/^~^_.jpg" style="height:210px;" class="card-img-top alt=""></a>
+      <p class=" card-text text-center fw-bold">Beautiful Key holder</p>
+                    </div>
+                </div>
+                <!-- <div class="card me-5" style="width: 200px; height: 300px;">
+                    <div class="card-body">
+                        <img src="./images/2025’s Space-Saving Hack_ This Spice Rack Rotates & Holds 30 Jars!.jpg"
+                            style="height:210px;" class="card-img-top alt="">
+      <p class=" card-text text-center fw-bold">Space-Saving Spice Rack</p>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </div>
+    <!-- home products end -->
+    </div>
+    </div>
+    </div>
+</body>
+
+<

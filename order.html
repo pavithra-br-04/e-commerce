@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders</title>
+    <!-- bs link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- Js link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- fontawesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- css link -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- navbar start   bg-body-tertiary -->
+    <nav class="navbar navbar-expand-lg border border-2 border-success">
+        <div class="container-fluid d-flex justify-content-between">
+            <div>
+                <div class="Brand"><a class="navbar-brand display-3 fs-3 fw-bold" href="#"><img
+                            src="./images/Snap.n.Shop (4)4.png" style="width: 300px; height:80px" alt=""></a></div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div style="width:75%;" class="d-flex justify-content-between">
+                <div>
+                    <form class="d-flex" role="search" style="width:500px;">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+                <div style="width: 300px;" class="d-flex justify-content-evenly">
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active me-3" aria-current="page" href="index.html">Home</a>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle me-3" role="button"
+                                    data-bs-toggle="dropdown">
+                                    Account</a>
+                                <!-- <button class="btn btn-light me-3 nav-link dropdown-toggle" data-bs-toggle="dropdown"><a href="signin.html" class="text-dark">Login</a></button> -->
+                                <!-- New Customer    <span class="ms-5 text-primary">Sign-Up</span> -->
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+                                    <li><a class="dropdown-item" href="order.html">Orders</a></li>
+                                    <li><a class="dropdown-item" href="#">Wishlist(6)</a></li>
+                                    <li><a class="dropdown-item" href="#">Notification</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="./landing.html">Logout</a></li>
+                            </li>
+                        </ul>
+
+                        <!-- <li class="nav-item">
+                                <a class="me-5" aria-disabled="true">profile</a>
+                            </li> -->
+                        <li class="nav-item">
+                            <button type="button" class="btn btn-outline-success position-relative">
+                                <a href="cart.html" class="cart"><i class="fa-solid fa-cart-shopping "></i>Cart</a>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    2
+                                    <span class="visually-hidden">unread messages</span>
+                                </span>
+                            </button>
+
+                            <!-- <a class="nav-link" href="#"> -->
+                        </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar end -->
+    <center>
+        <div style="margin-top: 30px; margin-left:auto;margin-right:auto;" class="">
+            <form class="d-flex mb-5" role="search" style="width:600px;">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button style="width: 200px;" class="btn btn-outline-success" type="submit">Search Orders</button>
+            </form>
+    </center>
+    <div style="background-color:#e7f6d1;" class="order-list ps-5 ">Order Status</div> <br><br>
+    <div style="width: 390px; height:5px; margin-left:auto; margin-right:auto;" class="order-tracker">
+            <div class="step completed me-4 text-success fw-bold">Ordered</div>
+            <div class="step completed me-4 text-success fw-bold">Shipped</div>
+            <div class="step active me-2 text-warning fw-bold">Out for Delivery</div>
+            <div class="step text-secondary fw-bold">Delivered</div>
+        </div>
+        
+    <div style="width: 300px; height:5px; margin-left:auto; margin-right:auto;" class="progress-stacked">
+        <div class="progress " role="progressbar" aria-label="Segment one" aria-valuenow="33" aria-valuemin="0"
+            aria-valuemax="100" style="width: 100px;">
+            <div class="progress-bar bg-success"></div>
+        </div>
+        <div class="progress" role="progressbar" aria-label="Segment two" aria-valuenow="33" aria-valuemin="0"
+            aria-valuemax="100" style="width: 100px">
+            <div class="progress-bar bg-warning"></div>
+        </div>
+        <div class="progress" role="progressbar" aria-label="Segment three" aria-valuenow="33" aria-valuemin="0"
+            aria-valuemax="100" style="width: 100px">
+            <div class="progress-bar bg-secondary"></div>
+        </div>
+    </div>
+    <br> <br> <br>
+    <div style="background-color:#e7f6d1;" class="order-list ps-5 ">Ordered List</div>
+    <br> <br>
+    <div class="ms-5">
+        <div class="card mb-3" style="max-width: 1000px;height:200px">
+            <div class="row g-0">
+                <div style="width: 200px;height:75px;" class="col-md-12">
+                    <a href="./ethinic.html"> <img src="./images/download (10).jpg" class="img-fluid rounded-start"
+                            style="height:200px ;" alt="..."></a>
+                </div>
+                <div class="col-md-8 mt-5">
+                    <div style="width: 800px;" class="card-body d-flex justify-content-evenly">
+                        <div>
+                            <h5 class="card-title">Ethinic Kurthi Set</h5>
+                            <!-- <p class="card-text">colour : Green  Size : M</p> -->
+                            <p class="card-text"><small class="text-body-secondary">colour: Green Size: M</small></p>
+                        </div>
+                        <div style="font-size: 20px;font-weight:bold;">
+                            ₹4990
+                        </div>
+                        <div>
+                            <h6 class="card-title ms-5">Delivered on Mar 05</h6>
+                            <p class="card-text"><small class="text-body-secondary ms-5">Your Item has been
+                                    Delivered</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ms-5">
+        <div class="card mb-3" style="max-width: 1000px;height:200px">
+            <div class="row g-0">
+                <div style="width: 200px;height:75px;" class="col-md-12">
+                    <a href="./airpod.html"> <img src="./images/download (1).jpg" class="img-fluid rounded-start"
+                            style="height:200px ;" alt="..."></a>
+                </div>
+                <div class="col-md-8 mt-5">
+                    <div style="width: 800px;" class="card-body d-flex justify-content-evenly">
+                        <div>
+                            <h5 class="card-title">Ethinic Kurthi Set</h5>
+                            <!-- <p class="card-text">colour : Green  Size : M</p> -->
+                            <p class="card-text"><small class="text-body-secondary">colour: white</small></p>
+                        </div>
+                        <div style="font-size: 20px;font-weight:bold;">
+                            ₹17,990
+                        </div>
+                        <div>
+                            <h6 class="card-title ms-5">Delivered on Jan 10</h6>
+                            <p class="card-text"><small class="text-body-secondary ms-5">Your Item has been
+                                    Delivered</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+</body>
+
+</html>
